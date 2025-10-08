@@ -1,0 +1,39 @@
+*{
+    margin: 0%;
+}
+
+h1{
+    color: rgb(255, 111, 0);
+    text-align: center;
+}
+
+h3{
+    color: rgb(110, 105, 105);
+}
+
+.sub{
+   color: #ff0000;
+}
+
+#sub1{
+    color: turquoise;
+}
+
+.action:hover{
+    color: bisque;
+}
+
+.action{
+    text-align: center;
+    border: 5px solid #1100ff;
+    color: #ff0000;
+    background-color: aquamarine;
+    padding: 50px;
+    margin: 50px;    
+}
+
+.para{
+    border: 0px solid coral;
+    background-color: beige;
+    padding: 30px;
+}
